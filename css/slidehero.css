@@ -180,7 +180,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 .sw-slide.cube-in-right .sw-product,
 .sw-slide.cube-in-left .sw-product{
   animation:productEnter 1.15s .2s cubic-bezier(.16,1,.3,1) both,
-            productFloat 5s 1.35s ease-in-out infinite;
+            productFloat 6.2s 1.35s ease-in-out infinite;
 }
 
 @keyframes productEnter{
@@ -188,8 +188,8 @@ body{font-family:Arial,Helvetica,sans-serif}
   100%{opacity:1;transform:translateY(-50%) translateX(0) scale(1) rotate(0)}
 }
 @keyframes productFloat{
-  0%,100%{margin-top:0;filter:drop-shadow(0 30px 28px rgba(0,0,0,.28))}
-  50%{margin-top:-16px;filter:drop-shadow(0 42px 34px rgba(0,0,0,.22))}
+  0%,100%{translate:0 0}
+  50%{translate:0 -10px}
 }
 
 .sw-float--food{width:min(26vw,600px);right:5%;bottom:30%}
@@ -200,22 +200,22 @@ body{font-family:Arial,Helvetica,sans-serif}
 .sw-float--coconuts{width:min(13vw,670px);right:33%;top:17%}
 .sw-float--rice{width:min(17vw,930px);right:-1%;bottom:-1%}
 
-.sw-slide.is-active .sw-float--a,.cube-in-right .sw-float--a,.cube-in-left .sw-float--a{animation:floatInA 1.15s .32s cubic-bezier(.16,1,.3,1) both,floatA 6.2s 1.45s ease-in-out infinite}
-.sw-slide.is-active .sw-float--b,.cube-in-right .sw-float--b,.cube-in-left .sw-float--b{animation:floatInB 1.2s .25s cubic-bezier(.16,1,.3,1) both,floatB 7s 1.5s ease-in-out infinite}
-.sw-slide.is-active .sw-float--c,.cube-in-right .sw-float--c,.cube-in-left .sw-float--c{animation:floatInC 1.05s .38s cubic-bezier(.16,1,.3,1) both,floatC 5.4s 1.45s ease-in-out infinite}
-.sw-slide.is-active .sw-float--d,.cube-in-right .sw-float--d,.cube-in-left .sw-float--d{animation:floatInD 1.25s .24s cubic-bezier(.16,1,.3,1) both,floatD 6.7s 1.55s ease-in-out infinite}
-.sw-slide.is-active .sw-float--e,.cube-in-right .sw-float--e,.cube-in-left .sw-float--e{animation:floatInE 1.2s .28s cubic-bezier(.16,1,.3,1) both,floatE 6.4s 1.5s ease-in-out infinite}
+.sw-slide.is-active .sw-float--a,.cube-in-right .sw-float--a,.cube-in-left .sw-float--a{animation:floatInA 1.15s .32s cubic-bezier(.16,1,.3,1) both,floatA 7.2s 1.47s ease-in-out infinite}
+.sw-slide.is-active .sw-float--b,.cube-in-right .sw-float--b,.cube-in-left .sw-float--b{animation:floatInB 1.2s .25s cubic-bezier(.16,1,.3,1) both,floatB 8s 1.45s ease-in-out infinite}
+.sw-slide.is-active .sw-float--c,.cube-in-right .sw-float--c,.cube-in-left .sw-float--c{animation:floatInC 1.05s .38s cubic-bezier(.16,1,.3,1) both,floatC 6.4s 1.43s ease-in-out infinite}
+.sw-slide.is-active .sw-float--d,.cube-in-right .sw-float--d,.cube-in-left .sw-float--d{animation:floatInD 1.25s .24s cubic-bezier(.16,1,.3,1) both,floatD 7.7s 1.49s ease-in-out infinite}
+.sw-slide.is-active .sw-float--e,.cube-in-right .sw-float--e,.cube-in-left .sw-float--e{animation:floatInE 1.2s .28s cubic-bezier(.16,1,.3,1) both,floatE 7.4s 1.48s ease-in-out infinite}
 
 @keyframes floatInA{from{opacity:0;transform:translate(90px,35px) scale(.92)}to{opacity:1;transform:none}}
 @keyframes floatInB{from{opacity:0;transform:translate(55px,65px) rotate(4deg)}to{opacity:1;transform:none}}
 @keyframes floatInC{from{opacity:0;transform:translate(30px,-55px) rotate(-7deg) scale(.9)}to{opacity:1;transform:none}}
 @keyframes floatInD{from{opacity:0;transform:translate(70px,20px) scale(.9)}to{opacity:1;transform:none}}
 @keyframes floatInE{from{opacity:0;transform:translate(100px,60px)}to{opacity:1;transform:none}}
-@keyframes floatA{0%,100%{margin:0}50%{margin-right:16px;margin-bottom:8px}}
-@keyframes floatB{0%,100%{margin:0;rotate:0deg}50%{margin-right:12px;margin-bottom:12px;rotate:-1.2deg}}
-@keyframes floatC{0%,100%{margin:0;rotate:0deg}50%{margin-right:-8px;margin-top:12px;rotate:2deg}}
-@keyframes floatD{0%,100%{margin:0;rotate:0deg}50%{margin-right:12px;margin-top:-10px;rotate:1.4deg}}
-@keyframes floatE{0%,100%{margin:0}50%{margin-right:14px;margin-bottom:9px}}
+@keyframes floatA{0%,100%{translate:0 0}50%{translate:-10px -5px}}
+@keyframes floatB{0%,100%{translate:0 0;rotate:0deg}50%{translate:-8px -8px;rotate:-.8deg}}
+@keyframes floatC{0%,100%{translate:0 0;rotate:0deg}50%{translate:5px 8px;rotate:1.2deg}}
+@keyframes floatD{0%,100%{translate:0 0;rotate:0deg}50%{translate:-8px -6px;rotate:.9deg}}
+@keyframes floatE{0%,100%{translate:0 0}50%{translate:-9px -6px}}
 
 .sw-particle{position:absolute;z-index:6;width:8px;height:8px;border-radius:50%;background:rgba(255,224,151,.8);box-shadow:0 0 18px rgba(255,211,116,.9);opacity:0}
 .sw-particle--1{left:68%;top:27%}.sw-particle--2{left:80%;top:58%;width:5px;height:5px}.sw-particle--3{left:60%;top:72%;width:6px;height:6px}
