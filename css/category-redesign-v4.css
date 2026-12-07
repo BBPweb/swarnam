@@ -311,12 +311,15 @@
     }
 
     .sw-v4-hero-img {
-        aspect-ratio: 1.55;
-        padding: 18px
+        display: block;
+        aspect-ratio: auto;
+        padding: 0
     }
 
     .sw-v4-hero-img img {
-        max-height: 235px
+        display: block;
+        height: auto;
+        max-height: none
     }
 
     .sw-v4-browse {
