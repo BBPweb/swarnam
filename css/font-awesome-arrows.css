@@ -1,0 +1,42 @@
+/* Font Awesome Free 6.7.2 Solid. License: fonts/font-awesome-LICENSE.txt */
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  src: url("fonts/fa-solid-900.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+}
+
+:root {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+}
+
+.fa-solid {
+  display: inline-block;
+  line-height: 1;
+}
+
+.fa-solid::before {
+  font: var(--fa-font-solid);
+  text-rendering: auto;
+}
+
+.fa-arrow-left::before {
+  content: "\f060";
+}
+
+.fa-arrow-right::before {
+  content: "\f061";
+}
+
+.fa-arrow-up::before {
+  content: "\f062";
+}
+
+.fa-chevron-down::before {
+  content: "\f078";
+}
+
+.fa-rotate-by {
+  transform: rotate(var(--fa-rotate-angle));
+}
