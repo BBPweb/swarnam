@@ -2,8 +2,16 @@
   --detail-ink: #203d2d;
   --detail-muted: #657164;
   --detail-gold: #a87938;
-  background: #fbf9f3;
+  --detail-bg: #fbf8f0;
+  background: var(--detail-bg);
   color: var(--detail-ink);
+}
+
+.product-detail-page > section,
+.product-detail-page > main > section {
+  background: var(--detail-bg) !important;
+  padding-block: clamp(24px, 3vw, 40px) !important;
+  padding-inline: 0 !important;
 }
 
 .product-detail-page .sw-detail-crumb {
@@ -17,62 +25,43 @@
 }
 
 .product-detail-page .sw-detail-hero {
-  padding: clamp(44px, 6vw, 82px) 28px clamp(64px, 8vw, 108px) !important;
+  padding-inline: 28px !important;
   overflow: hidden;
-  background:
-    radial-gradient(ellipse at 82% 18%, rgba(210, 178, 116, .2), transparent 34%),
-    linear-gradient(130deg, #f8f5eb 0%, #f1eadb 57%, #e9e2d2 100%) !important;
 }
 
 .product-detail-page .sw-detail-hero::before {
-  top: -210px;
-  right: -120px;
-  width: 540px;
-  height: 540px;
-  border-color: rgba(49, 90, 64, .1);
-  box-shadow: 0 0 0 42px rgba(49, 90, 64, .035), 0 0 0 88px rgba(49, 90, 64, .025);
+  content: none;
 }
 
 .product-detail-page .sw-detail-hero .featured-grid,
 .product-detail-page .sw-detail-hero .leftsidecontent {
   grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
-  gap: clamp(38px, 6vw, 88px);
+  gap: clamp(38px, 2vw, 88px);
 }
 
 .product-detail-page .sw-detail-hero .featured-visual,
 .product-detail-page .sw-detail-hero .rightsideimg {
-  position: relative;
-  min-height: clamp(390px, 42vw, 570px);
-padding:3%;
-  border: 1px solid rgba(255, 255, 255, .86);
-  border-radius: 32px;
-  background:
-    radial-gradient(ellipse at 50% 54%, rgba(255, 255, 255, .98) 0%, rgba(249, 246, 235, .94) 49%, rgba(227, 216, 193, .78) 100%);
-  box-shadow: 0 28px 72px rgba(47, 57, 37, .13), inset 0 1px rgba(255, 255, 255, .9);
-}
-
-.product-detail-page .sw-detail-hero .featured-visual::before,
-.product-detail-page .sw-detail-hero .rightsideimg::before {
-  position: absolute;
-  inset: 14px;
-  border: 1px solid rgba(168, 121, 56, .13);
-  border-radius: 24px;
-  content: "";
-  pointer-events: none;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 
 .product-detail-page .sw-detail-hero .featured-visual img,
 .product-detail-page .sw-detail-hero .rightsideimg img {
-  position: relative;
-  z-index: 1;
-  /* max-height: 490px; */
-  filter: drop-shadow(0 26px 20px rgba(49, 43, 29, .2));
-  transition: transform .45s ease;
-}
-
-.product-detail-page .sw-detail-hero .featured-visual:hover img,
-.product-detail-page .sw-detail-hero .rightsideimg:hover img {
-  transform: translateY(-5px) scale(1.025);
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(340px, 85vw, 560px);
+  margin: 0;
+  object-fit: contain;
+  filter: none;
+  border-radius: 20px;
 }
 
 .product-detail-page .sw-detail-hero .eyebrow {
@@ -158,10 +147,6 @@ padding:3%;
   max-width: 760px;
 }
 
-:is(.product-detail-page > section, .product-detail-page > main > section):not(.sw-detail-hero) {
-  padding: clamp(64px, 7.5vw, 104px) 0 !important;
-}
-
 .product-detail-page .section-head {
   margin-bottom: 44px;
 }
@@ -239,10 +224,7 @@ padding:3%;
 
 :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section {
   position: relative;
-  padding: clamp(64px, 7.5vw, 98px) 24px !important;
-  background:
-    radial-gradient(ellipse at 100% 0, rgba(181, 124, 48, .09), transparent 38%),
-    #fbf8f0 !important;
+  padding-inline: 24px !important;
 }
 
 :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section > .container,
@@ -331,10 +313,7 @@ padding:3%;
 
 :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section + section {
   position: relative;
-  padding: clamp(64px, 7.5vw, 98px) 24px !important;
-  background:
-    radial-gradient(ellipse at 0 100%, rgba(181, 124, 48, .1), transparent 42%),
-    #f1f3eb !important;
+  padding-inline: 24px !important;
 }
 
 :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section + section .section-head {
@@ -383,7 +362,7 @@ padding:3%;
 @media (max-width: 700px) {
   :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section,
   :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section + section {
-    padding: 52px 20px !important;
+    padding-inline: 20px !important;
   }
 
   :is(.product-detail-page > section, .product-detail-page > main > section).sw-detail-hero + section .section-head,
@@ -411,10 +390,7 @@ padding:3%;
 :is(.product-detail-page > section, .product-detail-page > main > section).product-faq {
   position: relative;
   overflow: hidden;
-  padding: clamp(64px, 7.5vw, 104px) 24px !important;
-  background:
-    radial-gradient(ellipse at 8% 0, rgba(181, 124, 48, .09), transparent 38%),
-    #fbf8f0 !important;
+  padding-inline: 24px !important;
 }
 
 .product-detail-page .product-faq > .container {
@@ -524,7 +500,7 @@ padding:3%;
 
 @media (max-width: 700px) {
   :is(.product-detail-page > section, .product-detail-page > main > section).product-faq.product-faq {
-    padding: 52px 20px !important;
+    padding-inline: 20px !important;
   }
 
   .product-detail-page .product-faq .section-head {
@@ -556,11 +532,6 @@ padding:3%;
     grid-template-areas: "visual" "copy";
     gap: 34px;
   }
-
-  .product-detail-page .sw-detail-hero .featured-visual,
-  .product-detail-page .sw-detail-hero .rightsideimg {
-    min-height: clamp(330px, 64vw, 470px);
-  }
 }
 
 @media (max-width: 700px) {
@@ -569,20 +540,7 @@ padding:3%;
   }
 
   .product-detail-page .sw-detail-hero {
-    padding: 38px 20px 54px !important;
-  }
-
-  .product-detail-page .sw-detail-hero .featured-visual,
-  .product-detail-page .sw-detail-hero .rightsideimg {
-    min-height: min(92vw, 390px);
-    padding: 24px;
-    border-radius: 22px;
-  }
-
-  .product-detail-page .sw-detail-hero .featured-visual::before,
-  .product-detail-page .sw-detail-hero .rightsideimg::before {
-    inset: 10px;
-    border-radius: 16px;
+    padding-inline: 20px !important;
   }
 
   .product-detail-page .sw-detail-hero .sw-detail-title {
@@ -596,10 +554,6 @@ padding:3%;
   .product-detail-page .sw-detail-cta .btn {
     width: 100%;
     justify-content: center;
-  }
-
-  :is(.product-detail-page > section, .product-detail-page > main > section):not(.sw-detail-hero) {
-    padding: 56px 0 !important;
   }
 
   .product-detail-page .pillar {
