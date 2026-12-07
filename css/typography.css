@@ -5,15 +5,11 @@ body * {
   font-family: "Figtree", Arial, sans-serif !important;
 }
 
-body h1,
-body h2,
-body h3,
-body h4,
-body h5,
-body h6,
+body :is(h1, h2, h3, h4, h5, h6, [role="heading"], em),
+body :is(h1, h2, h3, h4, h5, h6, [role="heading"]) *,
 body .display,
 body .display-italic {
-  font-family: "Gelasio", Georgia, serif !important;
+  font-family: 'Gelasio', Georgia, serif !important;
 }
 
 body .sw-v4-page .sw-v4-hero h1,

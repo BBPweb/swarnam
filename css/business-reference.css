@@ -408,7 +408,7 @@
 
 #page-business .business-strengths__heading h2 {
   color: #17251c;
-  font-family: 'Figtree', Arial, sans-serif !important;
+  font-family: 'Gelasio', Georgia, serif !important;
   font-size: clamp(32px, 3.7vw, 54px) !important;
   font-weight: 400 !important;
   letter-spacing: -.045em;
@@ -461,7 +461,7 @@
 #page-business .business-strength h3 {
   margin: 0 0 12px;
   color: #203d2d;
-  font-family: 'Figtree', Arial, sans-serif !important;
+  font-family: 'Gelasio', Georgia, serif !important;
   font-size: clamp(18px, 1.55vw, 21px) !important;
   font-weight: 700 !important;
   letter-spacing: -.03em;
