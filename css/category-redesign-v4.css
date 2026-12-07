@@ -338,7 +338,16 @@
     }
 
     .sw-v4-card-img {
-        padding: 12px
+        display: block
+    }
+
+    .sw-v4-card-img img {
+        display: block;
+        max-height: none
+    }
+
+    .sw-v4-card:hover .sw-v4-card-img img {
+        transform: none
     }
 
     .sw-v4-card h3 {
@@ -358,14 +367,6 @@
 @media(max-width:470px) {
     .sw-v4-grid {
         grid-template-columns: 1fr
-    }
-
-    .sw-v4-card-img {
-        aspect-ratio: 1.6
-    }
-
-    .sw-v4-card-img img {
-        max-height: min(100%, 230px)
     }
 
     .sw-v4-desc {
