@@ -171,7 +171,7 @@ body{font-family:Arial,Helvetica,sans-serif}
   filter:drop-shadow(0 30px 28px rgba(0,0,0,.28));
 }
 .sw-product{right:10%;top:50%;transform:translateY(-50%)}
-.sw-product--puttu{width:min(21vw,500px)}
+.sw-product--puttu{width:min(21vw,500px);top:calc(50% + clamp(26px,3.4vw,48px))}
 .sw-product--gingelly{width:min(24vw,390px);right:13%}
 .sw-product--coconut{width:min(15vw,310px);right:19%}
 .sw-product--ricebran{width:min(13vw,225px);right:24%}
@@ -290,7 +290,7 @@ body{font-family:Arial,Helvetica,sans-serif}
   .sw-copy p{font-size:12px;line-height:1.55;margin:18px 0 20px}
   .sw-copy__eyebrow{font-size:8px;letter-spacing:.15em;margin-bottom:14px}
   .sw-product{top:30%;right:50%!important;transform:translate(50%,-50%)!important}
-  .sw-product--puttu{width:230px}.sw-product--gingelly{width:160px}.sw-product--coconut{width:138px}.sw-product--ricebran{width:105px}
+  .sw-product--puttu{width:230px;top:calc(30% + 26px)}.sw-product--gingelly{width:160px}.sw-product--coconut{width:138px}.sw-product--ricebran{width:105px}
   .sw-float--food{width:260px;right:2%;bottom:42%}.sw-float--herbs{width:300px;right:-10%;bottom:39%}.sw-float--seeds{width:140px;right:3%;top:9%}.sw-float--coconuts{width:310px;right:-4%;top:15%}.sw-float--rice{width:390px;right:-18%;bottom:38%}
   .sw-arrow{top:35%;width:40px;height:40px}.sw-arrow--prev{left:14px}.sw-arrow--next{right:14px}
   .sw-counter{right:22px;bottom:28px}.sw-pagination{bottom:30px}
