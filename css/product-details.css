@@ -84,6 +84,7 @@
 
 .product-detail-page .sw-detail-hero .sw-detail-title em {
   color: #8d632d;
+  font-style: normal !important;
 }
 
 .product-detail-page .sw-detail-hero .featured-content > p,
