@@ -16,7 +16,7 @@
   =========================================
   */
 
-  const REQUIRED_ORDER = [
+   const DESKTOP_ORDER = [
     'gingelly',
     'ricebran',
     'puttupodi',
@@ -26,6 +26,18 @@
     'dgessentials'
   ];
 
+  
+  const MOBILE_ORDER = [
+    'coconutoil',
+    'gingelly',
+    'puttupodi',
+    'ricebran',
+    'roastedricepowder'
+  ];
+
+  const REQUIRED_ORDER = window.matchMedia('(max-width: 700px)').matches
+    ? MOBILE_ORDER
+    : DESKTOP_ORDER;
   /*
   =========================================
   GET SLIDE WRAPPER
@@ -60,7 +72,9 @@
   =========================================
   */
 
-  const slides = [...slidesWrap.querySelectorAll('.sw-slide')];
+    const slides = REQUIRED_ORDER
+    .map(name => hero.querySelector(`.sw-slide[data-slide="${name}"]`))
+    .filter(Boolean);
 
   if (!slides.length) return;
 
@@ -101,7 +115,7 @@
   */
 
   const AUTOPLAY = 4000;
-  const CUBE_TIME = 950;
+  const CUBE_TIME = window.matchMedia('(max-width: 700px)').matches ? 0 : 950;
 
   let current = 0;
   let busy = false;
