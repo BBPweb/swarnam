@@ -296,6 +296,14 @@ body{font-family:Arial,Helvetica,sans-serif}
   .sw-slide__mobile-banner ~ :is(.sw-slide__bg, .sw-slide__banner, .sw-slide__shade, .sw-product, .sw-float, .sw-particle) {
     display: none;
   }
+  .sw-slide--dg-essentials .sw-copy.sw-copy--banner {
+    top: 5%;
+    bottom: auto;
+    left: 6%;
+    right: 6%;
+    width: auto;
+    text-align: left;
+  }
   /* Keep the copy in the open space above the products in the mobile artwork. */
   .sw-slide__mobile-banner ~ .sw-copy {
     top: 5%;

@@ -32,7 +32,9 @@
     'gingelly',
     'puttupodi',
     'ricebran',
-    'roastedricepowder'
+    'dishgold',
+    'roastedricepowder',
+    'dgessentials'
   ];
 
   const REQUIRED_ORDER = window.matchMedia('(max-width: 700px)').matches
