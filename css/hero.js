@@ -105,8 +105,13 @@
   const prev = document.getElementById('swPrev');
   const next = document.getElementById('swNext');
   const currentEl = document.getElementById('swCurrent');
+  const totalEl = hero.querySelector('.sw-counter span');
   const progress = document.getElementById('swProgress');
   const pagination = document.getElementById('swPagination');
+
+  if (totalEl) {
+    totalEl.textContent = `/ ${String(slides.length).padStart(2, '0')}`;
+  }
 
   /*
   =========================================
