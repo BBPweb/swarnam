@@ -26,20 +26,7 @@
     'dgessentials'
   ];
 
-  
-  const MOBILE_ORDER = [
-    'coconutoil',
-    'gingelly',
-    'puttupodi',
-    'ricebran',
-    'dishgold',
-    'roastedricepowder',
-    'dgessentials'
-  ];
-
-  const REQUIRED_ORDER = window.matchMedia('(max-width: 700px)').matches
-    ? MOBILE_ORDER
-    : DESKTOP_ORDER;
+  const REQUIRED_ORDER = DESKTOP_ORDER;
   /*
   =========================================
   GET SLIDE WRAPPER
